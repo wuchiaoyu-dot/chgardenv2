@@ -1,9 +1,11 @@
 node_modules/
 dist/
 *.log
+__pycache__/
+*.py[cod]
 
 .DS_Store
 Thumbs.db
 
 media_original_backup_*/
-snapshots/*.zip
+snapshots/

@@ -28,6 +28,38 @@ function qwenTtsAssetPath(scriptId: ScriptId, actNo: number) {
   return assetPath(`tts/${scriptId}_act${actNo}.wav`);
 }
 
+const managedAudioElements = new Set<HTMLAudioElement>();
+
+function trackManagedAudio(audio: HTMLAudioElement) {
+  managedAudioElements.add(audio);
+  return audio;
+}
+
+function stopManagedAudio(audio: HTMLAudioElement) {
+  audio.pause();
+  try {
+    audio.currentTime = 0;
+  } catch {
+    // Some media elements cannot seek until metadata has loaded.
+  }
+  audio.removeAttribute('src');
+  audio.load();
+  managedAudioElements.delete(audio);
+}
+
+function stopAllManagedAudio() {
+  [...managedAudioElements].forEach((audio) => stopManagedAudio(audio));
+  document.querySelectorAll('audio').forEach((audio) => {
+    audio.pause();
+    try {
+      audio.currentTime = 0;
+    } catch {
+      // Ignore non-seekable audio elements during page transitions.
+    }
+  });
+  window.speechSynthesis?.cancel();
+}
+
 const sampleClipOrder = ['clip_2', 'clip_3', 'clip_1', 'clip_4'];
 
 function clipOrderForScript(scriptId: ScriptId, editmatch?: any) {
@@ -173,6 +205,12 @@ function App() {
     const rec = roleRecommendationForTags(uniqueList(matches.flatMap((item: any) => item.resultTags || [])));
     setRoleDraft({ category: rec.category, roleId: rec.role, customName: '' });
   }, [screen, stationIdx, scriptId, materialClips, materialFiles]);
+
+  useEffect(() => {
+    return () => {
+      stopAllManagedAudio();
+    };
+  }, [screen]);
 
   useEffect(() => {
     document.querySelector('.phone-screen')?.scrollTo({ top: 0, behavior: 'instant' as ScrollBehavior });
@@ -845,6 +883,7 @@ function Scr4({ ctx }: { ctx: any }) {
 
 function AudioNarration({ stop, scriptId, stationIdx }: { stop: any; scriptId: ScriptId; stationIdx: number }) {
   const audioRef = useRef<HTMLAudioElement>(null);
+  const audioRunRef = useRef(0);
   const [playing, setPlaying] = useState(false);
   const [currentTime, setCurrentTime] = useState(0);
   const [duration, setDuration] = useState(0);
@@ -861,6 +900,8 @@ function AudioNarration({ stop, scriptId, stationIdx }: { stop: any; scriptId: S
   useEffect(() => {
     const audio = audioRef.current;
     if (!audio) return;
+    const runId = audioRunRef.current + 1;
+    audioRunRef.current = runId;
     setCurrentTime(0);
     setDuration(0);
     setPlaying(false);
@@ -871,17 +912,28 @@ function AudioNarration({ stop, scriptId, stationIdx }: { stop: any; scriptId: S
     const autoTimer = window.setTimeout(() => {
       audio.play()
         .then(() => {
+          if (audioRunRef.current !== runId) {
+            audio.pause();
+            return;
+          }
           setPlaying(true);
           setAutoplayBlocked(false);
         })
         .catch(() => {
+          if (audioRunRef.current !== runId) return;
           setPlaying(false);
           setAutoplayBlocked(true);
         });
     }, 120);
     return () => {
+      audioRunRef.current += 1;
       window.clearTimeout(autoTimer);
       audio.pause();
+      try {
+        audio.currentTime = 0;
+      } catch {
+        // Ignore non-seekable audio during page transitions.
+      }
     };
   }, [audioSrc]);
 
@@ -1446,13 +1498,11 @@ function FilmPlayer({ acts, roleId, roleName, label, scriptId }: { acts: any[]; 
   function stopSound() {
     soundRunRef.current += 1;
     if (bgmRef.current) {
-      bgmRef.current.pause();
-      bgmRef.current.currentTime = 0;
+      stopManagedAudio(bgmRef.current);
       bgmRef.current = null;
     }
     if (voiceRef.current) {
-      voiceRef.current.pause();
-      voiceRef.current.currentTime = 0;
+      stopManagedAudio(voiceRef.current);
       voiceRef.current = null;
     }
     window.speechSynthesis?.cancel();
@@ -1461,15 +1511,17 @@ function FilmPlayer({ acts, roleId, roleName, label, scriptId }: { acts: any[]; 
   function startNarration(runId: number) {
     if (!narrationOn) return Promise.resolve(false);
     const actNo = Number(act.act || index + 1);
-    const voice = new Audio(qwenTtsAssetPath(scriptId, actNo));
+    const voice = trackManagedAudio(new Audio(qwenTtsAssetPath(scriptId, actNo)));
     voice.volume = narrationVolume(scriptId);
     voice.playbackRate = qwenNarrationPlaybackRate(scriptId);
     voiceRef.current = voice;
     return voice.play()
       .then(() => true)
-      .catch(() => {
+      .catch((error) => {
         if (voiceRef.current === voice) voiceRef.current = null;
+        stopManagedAudio(voice);
         if (soundRunRef.current !== runId) return false;
+        if (error?.name === 'NotAllowedError' || error?.name === 'AbortError') return false;
         return playBrowserNarration(act.caption, scriptId);
       });
   }
@@ -1488,7 +1540,7 @@ function FilmPlayer({ acts, roleId, roleName, label, scriptId }: { acts: any[]; 
       return;
     }
     try {
-      const music = new Audio(bgmAssetPath(audioName));
+      const music = trackManagedAudio(new Audio(bgmAssetPath(audioName)));
       music.loop = true;
       music.preload = 'auto';
       const baseVolume = filmBgmBaseVolume(scriptId);
@@ -1496,11 +1548,20 @@ function FilmPlayer({ acts, roleId, roleName, label, scriptId }: { acts: any[]; 
       bgmRef.current = music;
       setSoundBlocked(false);
       const musicPromise = seekBgmHighlightStart(music, scriptId, actNo)
-        .then(() => music.play())
-        .then(() => true)
-        .catch(() => false);
+        .then(() => {
+          if (soundRunRef.current !== runId || bgmRef.current !== music) return false;
+          return music.play().then(() => true);
+        })
+        .catch(() => false)
+        .then((started) => {
+          if (!started) {
+            if (bgmRef.current === music) bgmRef.current = null;
+            stopManagedAudio(music);
+          }
+          return started;
+        });
       Promise.all([voicePromise, musicPromise]).then(([spoke, musicStarted]) => {
-        if (soundRunRef.current === runId) setSoundBlocked(!musicStarted && (!narrationOn || !spoke));
+        if (soundRunRef.current === runId) setSoundBlocked(!musicStarted || (narrationOn && !spoke));
       });
     } catch {
       voicePromise.then((spoke) => {

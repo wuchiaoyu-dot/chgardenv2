@@ -1147,7 +1147,7 @@ small,
   width: 154px;
   height: 96px;
   opacity: 0.16;
-  background: url("/assets/map/banner_liuyuan_map.png") center / cover no-repeat;
+  background: url("../assets/map/banner_liuyuan_map.png") center / cover no-repeat;
 }
 
 .route-guide-card {
