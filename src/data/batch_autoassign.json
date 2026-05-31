@@ -1,0 +1,18 @@
+{
+  "byScript": {
+    "liuyuanju": [
+      { "clip": "clip_2", "actNo": 1, "actName": "框景", "node": "n_louchuang", "conf": 92 },
+      { "clip": "clip_3", "actNo": 2, "actName": "立石", "node": "n_guanyunfeng", "conf": 90 },
+      { "clip": "clip_1", "actNo": 3, "actName": "书帖", "node": "n_qulang", "conf": 88 },
+      { "clip": "clip_4", "actNo": 4, "actName": "问香", "node": "n_guixuan", "conf": 89 },
+      { "clip": "still_liuming", "actNo": 3, "actName": "留名(群像)", "node": "n_wufeng", "conf": 80 }
+    ],
+    "shiyuzhe": [
+      { "clip": "clip_2", "actNo": 1, "actName": "听窗·框景", "node": "n_louchuang", "conf": 91 },
+      { "clip": "clip_1", "actNo": 2, "actName": "听水·莲影", "node": "n_qulang", "conf": 88 },
+      { "clip": "clip_3", "actNo": 3, "actName": "听石·冠云", "node": "n_guanyunfeng", "conf": 90 },
+      { "clip": "clip_4", "actNo": 4, "actName": "拼境·守护", "node": "n_guixuan", "conf": 89 }
+    ]
+  },
+  "fallback": { "placeholderStill": "still_liuming.jpg", "note": "缺失幕用占位帧补齐" }
+}

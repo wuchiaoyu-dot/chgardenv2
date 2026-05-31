@@ -1,0 +1,112 @@
+{
+  "scripts": {
+    "liuyuanju": {
+      "scriptId": "liuyuanju",
+      "stations": [
+        {
+          "idx": 1,
+          "nodeId": "n_louchuang",
+          "sceneName": "古木交柯·漏窗",
+          "quickTags": ["漏窗", "枝影", "园林框景"],
+          "confidence": 92,
+          "resultTags": ["漏窗", "枝影", "框景", "古木交柯"],
+          "verdict": "画面符合“框景”任务要求，可进入剧本补齐。",
+          "act": { "no": 1, "name": "漏窗", "narration": "这扇窗，框住了一整个方向。", "knowledge": "框景 —— 窗框即画框。" },
+          "storyboard": ["漏窗（当前素材）", "入景", "园林延展"],
+          "uploaded": [
+            { "name": "漏窗与枝影", "dur": "05s" },
+            { "name": "园林景深与人物背影", "dur": "08s" },
+            { "name": "近景窗框与绿意", "dur": "06s" }
+          ],
+          "suggest": [
+            { "id": "makeup", "label": "妆造入戏", "tag": "推荐", "cta": "去上传" },
+            { "id": "ask", "label": "问一行·补一课", "cta": "去补充" },
+            { "id": "act", "label": "加一段戏", "cta": "去录制" }
+          ]
+        },
+        {
+          "idx": 2,
+          "nodeId": "n_guanyunfeng",
+          "sceneName": "冠云峰",
+          "quickTags": ["太湖石", "倒影", "瘦皱漏透"],
+          "confidence": 90,
+          "resultTags": ["太湖石", "冠云峰", "瘦皱漏透", "倒影"],
+          "verdict": "画面符合“立石”要求。",
+          "act": { "no": 2, "name": "立石", "narration": "瘦皱漏透的太湖石，是这局棋的眼。", "knowledge": "立石 —— 名石立势。" },
+          "storyboard": ["远观石峰", "水面倒影", "石势特写"]
+        },
+        {
+          "idx": 3,
+          "nodeId": "n_qulang",
+          "sceneName": "曲廊",
+          "quickTags": ["曲廊", "书条石", "移步换景"],
+          "confidence": 88,
+          "resultTags": ["曲廊", "书条石", "移步换景", "法帖"],
+          "verdict": "画面符合“书廊”要求。",
+          "act": { "no": 3, "name": "书帖", "narration": "走一遍廊，等于读一遍法帖。", "knowledge": "书帖 —— 廊即法帖。" },
+          "storyboard": ["廊口", "沿廊行走", "书条石特写"]
+        },
+        {
+          "idx": 4,
+          "nodeId": "n_guixuan",
+          "sceneName": "闻木樨香轩",
+          "quickTags": ["桂树", "木樨", "禅意"],
+          "confidence": 89,
+          "resultTags": ["桂树", "木樨", "轩名", "禅意"],
+          "verdict": "画面符合“问香”要求。",
+          "act": { "no": 4, "name": "问香", "narration": "桂香动处，心要慢半拍。", "knowledge": "问香 —— 香动境动。" },
+          "storyboard": ["桂树特写", "轩名匾", "香径"]
+        }
+      ]
+    },
+    "shiyuzhe": {
+      "scriptId": "shiyuzhe",
+      "stations": [
+        {
+          "idx": 1,
+          "nodeId": "n_louchuang",
+          "sceneName": "漏窗",
+          "quickTags": ["漏窗", "花格", "光影"],
+          "confidence": 91,
+          "resultTags": ["漏窗", "花格", "光影", "借景"],
+          "verdict": "画面符合“漏景”手法要求。",
+          "act": { "no": 1, "name": "漏景", "narration": "漏窗不让你看透，是故意的。", "knowledge": "漏景 —— 疏密即节奏。" },
+          "storyboard": ["花格特写", "光影投墙", "窗外虚景"]
+        },
+        {
+          "idx": 2,
+          "nodeId": "n_guanyunfeng",
+          "sceneName": "冠云峰",
+          "quickTags": ["太湖石", "孔洞", "瘦皱漏透"],
+          "confidence": 90,
+          "resultTags": ["太湖石", "孔洞", "瘦皱漏透", "孤赏"],
+          "verdict": "画面符合“立峰”手法要求。",
+          "act": { "no": 2, "name": "立峰", "narration": "好石头的标准，只有四个字。", "knowledge": "立峰 —— 一峰成景。" },
+          "storyboard": ["绕石视角", "孔洞透光", "一峰独立"]
+        },
+        {
+          "idx": 3,
+          "nodeId": "n_qulang",
+          "sceneName": "曲廊",
+          "quickTags": ["折廊", "花街铺地", "移步换景"],
+          "confidence": 88,
+          "resultTags": ["折廊", "花街铺地", "移步换景"],
+          "verdict": "画面符合“曲廊”手法要求。",
+          "act": { "no": 3, "name": "曲廊", "narration": "路不走直的，是为了换景。", "knowledge": "曲廊 —— 一折一景。" },
+          "storyboard": ["廊的折线", "地面拼花", "景框切换"]
+        },
+        {
+          "idx": 4,
+          "nodeId": "n_guixuan",
+          "sceneName": "闻木樨香轩",
+          "quickTags": ["轩", "桂树", "对景"],
+          "confidence": 89,
+          "resultTags": ["轩", "桂树", "对景", "五感造境"],
+          "verdict": "画面符合“对景”手法要求。",
+          "act": { "no": 4, "name": "对景", "narration": "香也是景。", "knowledge": "对景 —— 五感造境。" },
+          "storyboard": ["轩的位置", "隔水对望", "香径收束"]
+        }
+      ]
+    }
+  }
+}

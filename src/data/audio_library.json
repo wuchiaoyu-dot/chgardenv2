@@ -1,0 +1,32 @@
+{
+  "library": {
+    "pingtan_soft": "music_pingtan_soft.mp3",
+    "sizhu_rise": "music_sizhu_rise.mp3",
+    "pingtan_walk": "music_pingtan_walk.mp3",
+    "guqin_calm": "music_guqin_calm.mp3",
+    "sizhu_finale": "music_sizhu_finale.mp3"
+  },
+  "stationMusic": {
+    "liuyuanju": { "1": "pingtan_soft", "2": "sizhu_rise", "3": "pingtan_walk", "4": "guqin_calm" },
+    "shiyuzhe": { "1": "pingtan_soft", "2": "sizhu_rise", "3": "pingtan_walk", "4": "guqin_calm" }
+  },
+  "filmBgm": {
+    "liuyuanju": { "1": "pingtan_soft", "2": "sizhu_rise", "3": "pingtan_walk", "4": "guqin_calm" },
+    "shiyuzhe": { "1": "pingtan_soft", "2": "sizhu_rise", "3": "pingtan_walk", "4": "guqin_calm" }
+  },
+  "aliases": {
+    "bgm_juzhu_01.mp3": "pingtan_soft",
+    "bgm_juzhu_02.mp3": "sizhu_rise",
+    "bgm_juzhu_03.mp3": "pingtan_walk",
+    "bgm_juzhu_04.mp3": "guqin_calm",
+    "bgm_gongjiang_01.mp3": "sizhu_rise",
+    "bgm_gongjiang_02.mp3": "pingtan_soft",
+    "bgm_gongjiang_03.mp3": "pingtan_walk",
+    "bgm_gongjiang_04.mp3": "guqin_calm",
+    "music_pingtan_soft": "pingtan_soft",
+    "music_sizhu_rise": "sizhu_rise",
+    "music_pingtan_walk": "pingtan_walk",
+    "music_guqin_calm": "guqin_calm",
+    "music_sizhu_finale": "sizhu_finale"
+  }
+}

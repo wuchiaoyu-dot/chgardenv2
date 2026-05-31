@@ -1,0 +1,14 @@
+{
+  "mapImage": "map_liuyuan_illustrated.png",
+  "liveLabel": "正在玩 · 12 人",
+  "hotspots": [
+    { "id": "n_guanyunfeng", "name": "冠云峰", "x": 0.18, "y": 0.22, "active": true },
+    { "id": "n_louchuang", "name": "漏窗", "x": 0.52, "y": 0.3, "active": true },
+    { "id": "n_qulang", "name": "曲廊", "x": 0.33, "y": 0.58, "active": true },
+    { "id": "n_guixuan", "name": "闻木樨香轩", "x": 0.68, "y": 0.68, "active": true },
+    { "id": "g1", "name": "", "x": 0.38, "y": 0.3, "active": false },
+    { "id": "g2", "name": "", "x": 0.1, "y": 0.56, "active": false },
+    { "id": "g3", "name": "", "x": 0.61, "y": 0.6, "active": false },
+    { "id": "g4", "name": "", "x": 0.9, "y": 0.42, "active": false }
+  ]
+}

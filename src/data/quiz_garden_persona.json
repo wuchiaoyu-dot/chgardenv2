@@ -1,0 +1,67 @@
+{
+  "quizId": "garden_persona",
+  "title": "园林人格 · 4 题",
+  "skippable": true,
+  "tiebreak": ["host", "artisan", "explorer"],
+  "questions": [
+    {
+      "id": "q1",
+      "text": "雨忽然落下来，你在留园里，第一反应是——",
+      "options": [
+        { "id": "a", "text": "钻进最近的轩里，看雨水顺着瓦当连成一线", "w": { "host": 2 } },
+        { "id": "b", "text": "走到漏窗前，看雨把窗外那幅画洗得更透", "w": { "artisan": 2 } },
+        { "id": "c", "text": "数一数这场雨会让几条游廊接起来不湿脚", "w": { "explorer": 2 } }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "只能带走园子里的一样声音，你选——",
+      "options": [
+        { "id": "a", "text": "隔水传来、听不清词的评弹", "w": { "host": 2 } },
+        { "id": "b", "text": "风穿过漏窗时那一下很轻的呜咽", "w": { "artisan": 2 } },
+        { "id": "c", "text": "脚踩在不同铺地上、忽高忽低的回响", "w": { "explorer": 2 } }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "朋友说这块太湖石真丑，你心里第一句是——",
+      "options": [
+        { "id": "a", "text": "丑得有故事——它当年差点没运到。", "w": { "host": 2 } },
+        { "id": "b", "text": "丑是表面，瘦皱漏透才是它的规矩。", "w": { "artisan": 2 } },
+        { "id": "c", "text": "丑不丑先放下，从哪个角度看它会变好看？", "w": { "explorer": 2 } }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "走完一座园，你最想发的朋友圈配文是——",
+      "options": [
+        { "id": "a", "text": "今天我是这园子里的一个角色。", "w": { "host": 3 } },
+        { "id": "b", "text": "原来每扇窗、每块石，都是被人安排过的。", "w": { "artisan": 3 } },
+        { "id": "c", "text": "这一圈走下来，我把藏着的门都找到了。", "w": { "explorer": 3 } }
+      ]
+    }
+  ],
+  "results": {
+    "host": {
+      "persona": "入戏人",
+      "portrait": "你不满足于看，你想成为。把自己放进故事里，园子才算活过来。",
+      "direction": "host",
+      "scriptId": "liuyuanju",
+      "play": "留园旧梦·红尘往事《留园局》"
+    },
+    "artisan": {
+      "persona": "解味人",
+      "portrait": "你看见的不是风景，是被设计过的心机。你想知道为什么这样造。",
+      "direction": "artisan",
+      "scriptId": "shiyuzhe",
+      "play": "墨客游园·诗踪寻迹《石语者》"
+    },
+    "explorer": {
+      "persona": "寻径人",
+      "portrait": "你把园林当成温柔的迷宫，乐趣在于把每条路、每扇门都走通。",
+      "direction": "explorer",
+      "scriptId": null,
+      "play": "园林秘境·时光之门（筹备中）"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "base": "/assets",
+  "avatars": {
+    "role_xu": "avatars/avatar_role_xu.png",
+    "role_liu": "avatars/avatar_role_liu.png",
+    "role_sheng": "avatars/avatar_role_sheng.png",
+    "role_lang": "avatars/avatar_role_lang.png",
+    "role_gui": "avatars/avatar_role_gui.png",
+    "role_teller": "avatars/avatar_role_teller.png",
+    "role_mason": "avatars/avatar_role_mason.png",
+    "role_amateur": "avatars/avatar_role_amateur.png"
+  },
+  "portraits": {
+    "portrait_female_xu.jpg": "portraits/portrait_female_xu.jpg",
+    "portrait_male_lang.jpg": "portraits/portrait_male_lang.jpg"
+  },
+  "covers": {
+    "cover_liuyuanju.jpg": "covers/cover_liuyuanju.jpg",
+    "cover_shiyuzhe.jpg": "covers/cover_shiyuzhe.jpg",
+    "cover_solo_xu_louchuang.jpg": "covers/cover_solo_xu_louchuang.jpg"
+  },
+  "entry": {
+    "hero_liuyuan.jpg": "entry/hero_liuyuan.jpg",
+    "entry_host.jpg": "entry/entry_host.jpg",
+    "entry_artisan.jpg": "entry/entry_artisan.jpg",
+    "entry_explorer.jpg": "entry/entry_explorer.jpg"
+  },
+  "map": {
+    "map_liuyuan_illustrated.png": "map/map_liuyuan_illustrated.png",
+    "banner_liuyuan_map.png": "map/banner_liuyuan_map.png"
+  },
+  "clips": {
+    "clip_1": { "poster": "clips/clip_1_poster.jpg", "label": "曲廊", "duration": "08s" },
+    "clip_2": { "poster": "clips/clip_2_poster.jpg", "label": "漏窗", "duration": "05s" },
+    "clip_3": { "poster": "clips/clip_3_poster.jpg", "label": "冠云峰", "duration": "07s" },
+    "clip_4": { "poster": "clips/clip_4_poster.jpg", "label": "桂轩", "duration": "06s" },
+    "still_liuming": { "poster": "clips/still_liuming.jpg", "label": "留名", "duration": "静帧" }
+  },
+  "misc": {
+    "watermark_spaceplay.png": "misc/watermark_spaceplay.png",
+    "icon_douyin.svg": "misc/icon_douyin.svg"
+  }
+}

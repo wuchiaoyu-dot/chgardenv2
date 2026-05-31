@@ -1,0 +1,37 @@
+{
+  "categories": [
+    { "id": "host", "label": "园林主人公", "roles": ["role_xu", "role_lang", "role_liu", "role_sheng", "role_gui"] },
+    { "id": "artisan", "label": "造园工匠", "roles": ["role_mason"] },
+    { "id": "gardener", "label": "园艺爱好者", "roles": ["role_amateur"] }
+  ],
+  "extraRoles": [
+    {
+      "id": "role_mason",
+      "name": "观窗者",
+      "gender": "neutral",
+      "category": "artisan",
+      "avatar": "avatar_role_mason.png",
+      "clip": "clip_3",
+      "tone": "拆解造园手法、冷静",
+      "hook": "你拍到了相石细节，工匠视角更搭。"
+    },
+    {
+      "id": "role_amateur",
+      "name": "拾香人",
+      "gender": "neutral",
+      "category": "gardener",
+      "avatar": "avatar_role_amateur.png",
+      "clip": "clip_4",
+      "tone": "植物节气、生活感、轻松",
+      "hook": "不必懂太多，先把这口桂花香记住。"
+    }
+  ],
+  "byStationTag": {
+    "框景": { "role": "role_xu", "reason": "画面偏故事感，适合入戏视角" },
+    "立石": { "role": "role_liu", "reason": "画面有气势，适合主人公叙事" },
+    "瘦皱漏透": { "role": "role_mason", "reason": "你拍到了相石细节，工匠视角更搭" },
+    "桂树": { "role": "role_amateur", "reason": "你的镜头停在植物上，园艺视角最自在" },
+    "木樨": { "role": "role_amateur", "reason": "满屏都是花与香，走园艺爱好者刚好" }
+  },
+  "default": { "role": "role_xu", "category": "host", "reason": "默认入戏视角" }
+}

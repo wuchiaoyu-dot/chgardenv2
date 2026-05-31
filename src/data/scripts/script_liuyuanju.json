@@ -1,0 +1,97 @@
+{
+  "scriptId": "liuyuanju",
+  "direction": "host",
+  "title": "留园局：姐姐们的牌面",
+  "shortTitle": "留园局",
+  "subtitle": "轻穿越 · 文化揭秘 · 园林知识",
+  "tags": ["轻穿越", "文化揭秘", "汉服友好"],
+  "cover": "cover_liuyuanju.jpg",
+  "ratioLabel": "本局 3 女 2 男",
+  "claimedLabel_list": "3/5",
+  "claimedLabel_select": "4/5",
+  "defaultRole": "role_xu",
+  "voiceLines": [
+    {
+      "gender": "female",
+      "label": "女声线",
+      "role": "role_xu",
+      "portrait": "portrait_female_xu.jpg",
+      "recommended": true,
+      "persona": "明·东园回声",
+      "field": "古木交柯·漏窗",
+      "hook": "这扇窗，框住了一整个方向。"
+    },
+    {
+      "gender": "male",
+      "label": "男声线",
+      "role": "role_lang",
+      "portrait": "portrait_male_lang.jpg",
+      "recommended": false,
+      "persona": "今·书帖传人",
+      "field": "曲廊·书条石",
+      "hook": "走慢一点，廊壁全是字。"
+    }
+  ],
+  "roles": [
+    {
+      "id": "role_xu",
+      "name": "徐东园小姐",
+      "gender": "female",
+      "status": "available",
+      "avatar": "avatar_role_xu.png",
+      "clip": "clip_2",
+      "field": "古木交柯·漏窗",
+      "hook": "这扇窗，框住了一整个方向。"
+    },
+    {
+      "id": "role_lang",
+      "name": "曲廊书郎",
+      "gender": "male",
+      "status": "available",
+      "avatar": "avatar_role_lang.png",
+      "clip": "clip_1",
+      "field": "曲廊·书条石",
+      "hook": "走慢一点，廊壁全是字。"
+    },
+    {
+      "id": "role_liu",
+      "name": "寒碧刘夫人",
+      "gender": "female",
+      "status": "taken",
+      "avatar": "avatar_role_liu.png",
+      "clip": "clip_3",
+      "field": "冠云峰",
+      "hook": "千疮百孔的石，为什么还立得住？"
+    },
+    {
+      "id": "role_sheng",
+      "name": "留园盛小姐",
+      "gender": "female",
+      "status": "taken",
+      "avatar": "avatar_role_sheng.png",
+      "clip": "still_liuming",
+      "field": "五峰仙馆",
+      "hook": "刘园不改音，只改字——留。"
+    },
+    {
+      "id": "role_gui",
+      "name": "闻香女史",
+      "gender": "female",
+      "status": "taken",
+      "avatar": "avatar_role_gui.png",
+      "clip": "clip_4",
+      "field": "闻木樨香轩",
+      "hook": "桂香动处，园理与人心相遇。"
+    },
+    {
+      "id": "role_teller",
+      "name": "说书人",
+      "gender": "male",
+      "status": "ensemble_only",
+      "avatar": "avatar_role_teller.png",
+      "clip": null,
+      "field": "群像汇合",
+      "hook": "三度易主，一字留园。"
+    }
+  ]
+}

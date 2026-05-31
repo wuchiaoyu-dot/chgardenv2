@@ -1,0 +1,47 @@
+{
+  "direction": "host",
+  "scriptId": "liuyuanju",
+  "stops": [
+    {
+      "idx": 1,
+      "nodeId": "n_louchuang",
+      "name": "漏窗",
+      "mustShoot": "拍漏窗框景 5 秒，带到窗内枝影",
+      "hook": "这扇窗，框住了一整个方向。",
+      "narration": "漏窗不为透光，为取景。《园冶》讲借景——墙上开洞，洞外枝影远景成一幅活画，即框景，限景即造景。",
+      "musicId": "music_pingtan_soft"
+    },
+    {
+      "idx": 2,
+      "nodeId": "n_guanyunfeng",
+      "name": "冠云峰远观",
+      "mustShoot": "远拍石峰 + 水面倒影",
+      "hook": "千疮百孔的石，为什么还立得住？",
+      "narration": "江南名石，相传出自北宋花石纲。相石讲瘦皱漏透，越千疮百孔越显风骨，它是整座园的眼。",
+      "musicId": "music_sizhu_rise"
+    },
+    {
+      "idx": 3,
+      "nodeId": "n_qulang",
+      "name": "曲廊",
+      "mustShoot": "沿廊行走，带书条石",
+      "hook": "走慢一点，廊壁全是字。",
+      "narration": "廊壁嵌历代书条石，走一遍廊等于读一遍法帖。移步换景，一步一行字、一处新景。",
+      "musicId": "music_pingtan_walk"
+    },
+    {
+      "idx": 4,
+      "nodeId": "n_guixuan",
+      "name": "闻木樨香轩",
+      "mustShoot": "拍桂树 / 植物特写",
+      "hook": "桂香动处，心要慢半拍。",
+      "narration": "“闻木樨香”出自禅宗公案——香不在远近，在你是否留心；轩名取此句。",
+      "musicId": "music_guqin_calm"
+    }
+  ],
+  "coCreate": [
+    { "id": "makeup", "title": "妆造入戏", "desc": "穿什么？AI 帮你搭配汉服" },
+    { "id": "ask", "title": "问一行·补一课", "desc": "随手问，AI 答典故" },
+    { "id": "act", "title": "加一段戏", "desc": "录一段口播或剧情" }
+  ]
+}

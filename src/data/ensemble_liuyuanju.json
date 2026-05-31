@@ -1,0 +1,17 @@
+{
+  "scriptId": "liuyuanju",
+  "title": "留园局·终局",
+  "durationSec": 60,
+  "ratio": { "need": 5, "done": 5 },
+  "progressMock": { "from": 68, "to": 100, "etaSec": 30 },
+  "steps": ["剧本解锁", "角色领取", "任务完成", "素材上传", "群像合成"],
+  "keyClips": ["clip_2", "clip_3", "clip_1", "clip_4"],
+  "acts": [
+    { "act": 1, "theme": "框景", "role": "role_xu", "node": "n_louchuang", "clip": "clip_2", "caption": "这扇窗，框住了一整个方向。", "knowledge": "框景：窗框即画框" },
+    { "act": 2, "theme": "立石", "role": "role_liu", "node": "n_guanyunfeng", "clip": "clip_3", "caption": "千疮百孔的石，立着的是风骨。", "knowledge": "立石：瘦皱漏透" },
+    { "act": 3, "theme": "留名", "role": "role_sheng", "node": "n_wufeng", "clip": "still_liuming", "caption": "刘园不改音，只改字——留。", "knowledge": "留：谐音亦心愿" },
+    { "act": 4, "theme": "书帖", "role": "role_lang", "node": "n_qulang", "clip": "clip_1", "caption": "走慢一点，廊壁全是字。", "knowledge": "书帖：廊即法帖" },
+    { "act": 5, "theme": "问香", "role": "role_gui", "node": "n_guixuan", "clip": "clip_4", "caption": "桂香动处，心要慢半拍。", "knowledge": "问香：香动境动" }
+  ],
+  "outro": { "role": "role_teller", "caption": "三度易主，一字留园。她们争的不是输赢，是让园留下来。" }
+}

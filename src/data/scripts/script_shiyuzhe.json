@@ -1,0 +1,37 @@
+{
+  "scriptId": "shiyuzhe",
+  "direction": "artisan",
+  "title": "石语者：听漏窗说",
+  "shortTitle": "石语者",
+  "subtitle": "深度文化 · 造园手法 · 无穿越",
+  "tags": ["园林知识", "深度文化", "无穿越"],
+  "cover": "cover_shiyuzhe.jpg",
+  "ratioLabel": "本局 1 位工匠视角",
+  "claimedLabel_list": "1/1",
+  "claimedLabel_select": "1/1",
+  "defaultRole": "role_mason",
+  "voiceLines": [
+    {
+      "gender": "neutral",
+      "label": "工匠声线",
+      "role": "role_mason",
+      "portrait": "portrait_male_lang.jpg",
+      "recommended": true,
+      "persona": "观窗者",
+      "field": "冠云峰·漏窗·曲廊",
+      "hook": "一座园的心机，都藏在你以为普通的地方。"
+    }
+  ],
+  "roles": [
+    {
+      "id": "role_mason",
+      "name": "观窗者",
+      "gender": "neutral",
+      "status": "available",
+      "avatar": "avatar_role_mason.png",
+      "clip": "clip_3",
+      "field": "冠云峰",
+      "hook": "好石头的标准，只有四个字。"
+    }
+  ]
+}

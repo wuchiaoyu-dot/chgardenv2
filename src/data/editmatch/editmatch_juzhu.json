@@ -1,0 +1,41 @@
+{
+  "direction": "host",
+  "scriptId": "liuyuanju",
+  "label": "短片名：留园局·徐家大小姐",
+  "clipOrder": ["clip_2", "clip_3", "clip_1", "clip_4"],
+  "watermark": "watermark_spaceplay.png",
+  "acts": [
+    {
+      "act": 1,
+      "clip": "clip_2",
+      "actName": "已在局中",
+      "caption": "今天穿越回明朝，来找三代园主的后人。框景框住的，是景，还是看景的人？",
+      "bgm": "bgm_juzhu_01.mp3",
+      "fx": "fx_juzhu_01.webm"
+    },
+    {
+      "act": 2,
+      "clip": "clip_3",
+      "actName": "冠云·藏秘",
+      "caption": "徐家建园时留下一个秘密；到盛家修园，把它藏进了冠云峰的底座之下。",
+      "bgm": "bgm_juzhu_02.mp3",
+      "fx": "fx_juzhu_02.webm"
+    },
+    {
+      "act": 3,
+      "clip": "clip_1",
+      "actName": "回眸·此身",
+      "caption": "池上开莲，我回头看这一眼——才发现，我不是在逛园，是在寻那些把园留下来的人。",
+      "bgm": "bgm_juzhu_03.mp3",
+      "fx": "fx_juzhu_03.webm"
+    },
+    {
+      "act": 4,
+      "clip": "clip_4",
+      "actName": "万古长留人",
+      "caption": "园可毁，石可碎，唯此情此意，万古长留。这个秘密，就是无论兴衰，都要把留园，留给后人。",
+      "bgm": "bgm_juzhu_04.mp3",
+      "fx": "fx_juzhu_04.webm"
+    }
+  ]
+}

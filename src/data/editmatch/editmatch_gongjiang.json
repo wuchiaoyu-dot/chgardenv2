@@ -1,0 +1,41 @@
+{
+  "direction": "artisan",
+  "scriptId": "shiyuzhe",
+  "label": "短片名：石语者·观窗者",
+  "clipOrder": ["clip_2", "clip_1", "clip_3", "clip_4"],
+  "watermark": "watermark_spaceplay.png",
+  "acts": [
+    {
+      "act": 1,
+      "clip": "clip_2",
+      "actName": "听窗·框景",
+      "caption": "窗在说话：「有个女主人曾在此，框住一段说不出口的心事。」",
+      "bgm": "bgm_gongjiang_02.mp3",
+      "fx": "fx_gongjiang_02.webm"
+    },
+    {
+      "act": 2,
+      "clip": "clip_1",
+      "actName": "听水·莲影",
+      "caption": "池上开莲，人影回眸；水在低语：「留不住的，化进水里。」",
+      "bgm": "bgm_gongjiang_03.mp3",
+      "fx": "fx_gongjiang_03.webm"
+    },
+    {
+      "act": 3,
+      "clip": "clip_3",
+      "actName": "听石·冠云",
+      "caption": "冠云峰笑了：「哎呀呀，你们又来拍我了，老夫这么受欢迎吗哈哈。」",
+      "bgm": "bgm_gongjiang_01.mp3",
+      "fx": "fx_gongjiang_01.webm"
+    },
+    {
+      "act": 4,
+      "clip": "clip_4",
+      "actName": "拼境·守护",
+      "caption": "遗憾在人，守护在园——不是窗在说话，是造园的人，把心事藏进了留园。",
+      "bgm": "bgm_gongjiang_04.mp3",
+      "fx": "fx_gongjiang_04.webm"
+    }
+  ]
+}

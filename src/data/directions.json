@@ -1,0 +1,29 @@
+[
+  {
+    "id": "host",
+    "entryTitle": "留园旧梦·红尘往事",
+    "genre": "剧情探索",
+    "scriptId": "liuyuanju",
+    "cover": "entry_host.jpg",
+    "status": "full",
+    "summary": "轻穿越、角色入戏，用四段空间素材拼出留园局。"
+  },
+  {
+    "id": "artisan",
+    "entryTitle": "墨客游园·诗踪寻迹",
+    "genre": "文化解谜",
+    "scriptId": "shiyuzhe",
+    "cover": "entry_artisan.jpg",
+    "status": "full",
+    "summary": "拆解漏窗、立峰、曲廊与对景的造园手法。"
+  },
+  {
+    "id": "explorer",
+    "entryTitle": "园林秘境·时光之门",
+    "genre": "寻宝冒险",
+    "scriptId": null,
+    "cover": "entry_explorer.jpg",
+    "status": "stub",
+    "summary": "温柔迷宫式寻径玩法，筹备中。"
+  }
+]

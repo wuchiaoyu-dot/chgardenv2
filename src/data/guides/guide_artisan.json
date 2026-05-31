@@ -1,0 +1,47 @@
+{
+  "direction": "artisan",
+  "scriptId": "shiyuzhe",
+  "stops": [
+    {
+      "idx": 1,
+      "nodeId": "n_louchuang",
+      "name": "漏窗",
+      "mustShoot": "贴近拍漏窗花格图案，带光影",
+      "hook": "漏窗不让你看透，是故意的。",
+      "narration": "漏窗是漏景之器：花格半遮，光影在墙上走，疏可走马、密不透风——透多少挡多少，是匠人替你定好的节奏。",
+      "musicId": "music_pingtan_soft"
+    },
+    {
+      "idx": 2,
+      "nodeId": "n_guanyunfeng",
+      "name": "冠云峰",
+      "mustShoot": "绕石半圈，拍透与不透的孔洞",
+      "hook": "一块石头的好坏，古人有四个字。",
+      "narration": "相石讲瘦皱漏透：瘦见骨、皱见纹、漏见空、透见光。冠云峰是江南置石孤赏的极致，一峰独立即成一景，是为立峰。",
+      "musicId": "music_sizhu_rise"
+    },
+    {
+      "idx": 3,
+      "nodeId": "n_qulang",
+      "name": "曲廊",
+      "mustShoot": "低角度拍廊的折线与地面铺装",
+      "hook": "路为什么不走直的？",
+      "narration": "廊取曲，是移步换景的手段：每折一次景框就换一次。脚下花街铺地用碎瓷卵石拼花，走路本身也被设计过。",
+      "musicId": "music_pingtan_walk"
+    },
+    {
+      "idx": 4,
+      "nodeId": "n_guixuan",
+      "name": "闻木樨香轩",
+      "mustShoot": "拍轩与周边植物，框出一处对景",
+      "hook": "香气也能造进园子里。",
+      "narration": "造园讲五感，闻木樨香轩以嗅觉造境；轩与对岸互为对景，一坐下，景与香一起到。",
+      "musicId": "music_guqin_calm"
+    }
+  ],
+  "coCreate": [
+    { "id": "makeup", "title": "妆造入戏", "desc": "造园工匠装束，AI 帮你搭" },
+    { "id": "ask", "title": "问一行·补一课", "desc": "随手问，AI 答造园手法" },
+    { "id": "act", "title": "加一段戏", "desc": "录一段讲解或旁白" }
+  ]
+}
